@@ -1,0 +1,79 @@
+{
+    // =========================
+    // General Editor Settings
+    // =========================
+    "editor.formatOnSave": true,
+    "editor.formatOnPaste": true,
+    "editor.formatOnType": true,
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.wordWrap": "on",
+    "editor.rulers": [80],
+    "editor.renderWhitespace": "selection",
+    "editor.renderControlCharacters": false,
+
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 800,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+
+    // =========================
+    // Dart / Flutter
+    // =========================
+    "[dart]": {
+        "editor.defaultFormatter": "Dart-Code.dart-code",
+        "editor.formatOnSave": true,
+
+    },
+
+    "dart.lineLength": 80,
+    "dart.previewFlutterUiGuides": true,
+    "dart.showTodos": true,
+    "dart.completeFunctionCalls": true,
+    "dart.updateImportsOnRename": true,
+    "dart.flutterHotReloadOnSave": "all",
+    "dart.openDevTools": "flutter",
+
+    // =========================
+    // Flutter Widget Guide
+    // =========================
+    "dart.previewFlutterUiGuidesCustomTracking": true,
+
+    // =========================
+    // Performance Optimization
+    // =========================
+    "editor.minimap.enabled": false,
+    "editor.smoothScrolling": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "smooth",
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": true,
+
+    // =========================
+    // Git Clean Workflow
+    // =========================
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "git.autofetch": true,
+
+    // =========================
+    // Terminal
+    // =========================
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.scrollback": 10000,
+
+    // =========================
+    // Explorer
+    // =========================
+    "explorer.confirmDelete": false,
+    "explorer.compactFolders": false,
+
+    // =========================
+    // Suggestions & IntelliSense
+    // =========================
+    "editor.quickSuggestions": {
+        "strings": true
+    },
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "on"
+}
