@@ -28,7 +28,7 @@ class MapState {
   }) {
     return MapState(
       currentPosition: currentPosition ?? this.currentPosition,
-      streamPosition: strieamPosition ?? this.streamPosition,
+      streamPosition: strieamPosition ?? streamPosition,
       mapType: mapType ?? this.mapType,
       stateType: stateType ?? this.stateType,
       googleMapController: googleMapController ?? this.googleMapController,
